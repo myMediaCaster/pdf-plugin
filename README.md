@@ -6,13 +6,13 @@ on the TV. It turns pages into PNG images on demand with [PDF.js](https://mozill
 It is the reference plugin for the [myMediaCaster plugin SDK](https://github.com/myMediaCaster/sdk): about 100 lines on
 top of PDF.js, implementing the `mmc.document-converter/1` interface.
 
-- **Manifest:** [`mymediacaster-plugin.json`](mymediacaster-plugin.json): handles `.pdf` / `application/pdf`, outputs PNG
-  (WebP and JPEG on request).
+- **Manifest:** at the top of `plugin.js`; the app reads it through the SDK when it loads the page. Handles `.pdf` /
+  `application/pdf`, outputs PNG (WebP and JPEG on request).
 - **Code:** [`plugin.js`](plugin.js).
   - It reads the file in ranges (`PDFDataRangeTransport`), so a large PDF isn't loaded whole.
   - It renders each page at the size asked for: a thumbnail, the screen, or the TV (as wide as the TV, at most 3840 px).
-- **Hosted at:** `https://mymediacaster.github.io/pdf-plugin/` (GitHub Pages, which sends the CORS header the app needs
-  to read the manifest).
+- **Hosted at:** `https://mymediacaster.github.io/pdf-plugin/` (GitHub Pages). To use it, add that address in
+  myMediaCaster's Settings → Plugins.
 
 ## What it doesn't do (yet)
 
@@ -26,8 +26,8 @@ top of PDF.js, implementing the `mmc.document-converter/1` interface.
 node ../sdk/tools/dev-server.mjs . 8800
 ```
 
-- In the SDK harness: `http://localhost:8801/harness/?manifest=http://127.0.0.1:8800/mymediacaster-plugin.json`.
-- In the app: open it with `?plugin=http://127.0.0.1:8800/mymediacaster-plugin.json`.
+- In the SDK harness: `http://localhost:8801/harness/?plugin=http://127.0.0.1:8800/`.
+- In the app: add `http://127.0.0.1:8800/` in Settings → Plugins, or open the app with `?plugin=http://127.0.0.1:8800/`.
 
 `sdk/mmc-plugin.js` is a copy of the SDK's file. Keep it identical.
 

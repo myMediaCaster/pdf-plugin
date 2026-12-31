@@ -25,7 +25,24 @@ class FileRange extends pdfjs.PDFDataRangeTransport {
     }
 }
 
+// What this plugin is. The app reads it through the SDK when it loads this page: no manifest file, no CORS.
+const manifest = {
+    id: 'com.mymediacaster.pdf',
+    name: 'PDF viewer',
+    version: '1.1.0',
+    description: 'Shows PDF documents page by page, on this device and on the TV. Built on PDF.js.',
+    author: 'myMediaCaster',
+    license: 'Apache-2.0',
+    homepage: 'https://github.com/myMediaCaster/pdf-plugin',
+    icon: 'icon.svg',
+    category: 'document',
+    interface: 'mmc.document-converter/1',
+    handles: { extensions: ['pdf'], mimeTypes: ['application/pdf', 'application/x-pdf'] },
+    outputs: ['image/png', 'image/webp', 'image/jpeg']
+};
+
 MMC.documentConverter({
+    manifest,
     async open(file, { progress }) {
         const task = pdfjs.getDocument({
             range: new FileRange(file),
