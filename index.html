@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF viewer · a myMediaCaster plugin</title>
+  <link rel="icon" href="icon.svg">
+  <style>
+    body { font: 15px/1.5 Roboto, system-ui, sans-serif; margin: 0; padding: 40px 24px; color: #222; background: #fafafa; }
+    main { max-width: 640px; margin: auto; }
+    img { width: 56px; height: 56px; vertical-align: middle; margin-right: 12px; }
+    code { background: #eee; padding: 1px 5px; border-radius: 4px; }
+    a { color: #0277bd; }
+  </style>
+</head>
+<body>
+  <!-- When myMediaCaster loads this page in its sandboxed iframe, plugin.js connects through the SDK and this text is never seen. -->
+  <main>
+    <h1><img src="icon.svg" alt="">PDF viewer</h1>
+    <p>This is a plugin for <a href="https://staging.mymediacaster.com/">myMediaCaster</a>. It turns PDF pages into images, so
+      PDFs open in the viewer and show on the TV, sharp. It runs in a sandboxed frame on its own site, and only ever sees the PDFs you open.</p>
+    <p>It is open source (Apache-2.0), built on <a href="https://mozilla.github.io/pdf.js/">PDF.js</a>.
+      Source and documentation: <a href="https://github.com/myMediaCaster/pdf-plugin">github.com/myMediaCaster/pdf-plugin</a>.
+      Manifest: <a href="mymediacaster-plugin.json"><code>mymediacaster-plugin.json</code></a>.</p>
+  </main>
+  <script type="module" src="plugin.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 1,
+  "id": "com.mymediacaster.pdf",
+  "name": "PDF viewer",
+  "description": "Shows PDF documents page by page, on this device and on the TV. Built on PDF.js.",
+  "version": "1.0.0",
+  "author": "myMediaCaster",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/myMediaCaster/pdf-plugin",
+  "entry": "index.html",
+  "icon": "icon.svg",
+  "types": ["converter"],
+  "category": "document",
+  "interface": "mmc.document-converter/1",
+  "handles": {
+    "extensions": ["pdf"],
+    "mimeTypes": ["application/pdf", "application/x-pdf"]
+  },
+  "outputs": ["image/png", "image/webp", "image/jpeg"],
+  "permissions": ["file-read"]
+}
