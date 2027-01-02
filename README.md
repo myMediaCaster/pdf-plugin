@@ -1,6 +1,6 @@
 # PDF viewer: a myMediaCaster plugin
 
-Opens PDF files in [myMediaCaster](https://staging.mymediacaster.com/): page by page on the phone or laptop, and sharp
+Opens PDF files in [myMediaCaster](https://mymediacaster.com/): page by page on the phone or laptop, and sharp
 on the TV. It turns pages into PNG images on demand with [PDF.js](https://mozilla.github.io/pdf.js/).
 
 It is the reference plugin for the [myMediaCaster plugin SDK](https://github.com/myMediaCaster/sdk): about 100 lines on
