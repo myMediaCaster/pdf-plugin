@@ -1,8 +1,8 @@
 {
  "pack": 1,
- "build": "2c67831d12e53e6f",
- "version": "1.1.0",
- "total": 4803729,
+ "build": "4da8083ac9c067c4",
+ "version": "1.1.1",
+ "total": 4805725,
  "files": [
   {
    "path": "LICENSE",
@@ -16,18 +16,18 @@
   },
   {
    "path": "index.html",
-   "size": 1484,
-   "hash": "a53f9765ffc1b553210ad9a10b638c9c74b5e3b326392251dfab05f556a0cb7e"
+   "size": 1552,
+   "hash": "829c9881b29a647a0f8f9da485932189c503c8c4987348fb3f46237fccc80432"
   },
   {
    "path": "plugin.js",
-   "size": 4949,
-   "hash": "14982d2ed26f69849de0ce9127d3bd67c82bd5cc21cdb74f4bbee6bf45fb6741"
+   "size": 4989,
+   "hash": "e847104a2791df6c0cfcb19e272e6403fe9f56c9599e11317dbb2fed63154dfa"
   },
   {
    "path": "sdk/mmc-plugin.js",
-   "size": 19338,
-   "hash": "a15d34854f0a70be01bdd36065d9b8689e93683c99d3a2e9c6f64aa5d61fca50"
+   "size": 21226,
+   "hash": "837b2d93010123711d4777f49b9a082d9642e90945837fa671a32656983cd175"
   },
   {
    "path": "vendor/pdfjs/LICENSE",
