@@ -29,7 +29,7 @@ class FileRange extends pdfjs.PDFDataRangeTransport {
 const manifest = {
     id: 'com.mymediacaster.pdf',
     name: 'PDF viewer',
-    version: '1.1.1',
+    version: '1.1.2',
     description: 'Shows PDF documents page by page, on this device and on the TV. Built on PDF.js.',
     author: 'myMediaCaster',
     license: 'Apache-2.0',
